@@ -19,7 +19,7 @@ tags:
   <h1>hadamard-quant-NPU40</h1>
 </div>
 
-Rotate and quantize tensors on the CPU using the conventions in [npu40-open-runtime](https://github.com/XylolabsInc/npu40-open-runtime/tree/v0.1.1). The package includes helpers for activation quantization, INT4 weights, and output dequantization.
+Rotate and quantize tensors on the CPU using the conventions in [xylo-npu-runtime](https://github.com/XylolabsInc/xylo-npu-runtime). The package includes helpers for activation quantization, INT4 weights, and output dequantization.
 
 ## Usage
 

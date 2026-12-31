@@ -19,8 +19,8 @@ Software stack for the PCIe NPU card and USB NPU stick, bundling the Linux kerne
 | `.` | [npu40-open-suite](https://github.com/XylolabsInc/npu40-open-suite) | `Makefile`, `scripts/`, `NOTICE`, and `LICENSE` | Proprietary 1.0 |
 | `driver/` | [npu40-open-driver](https://github.com/XylolabsInc/npu40-open-driver) | Linux PCIe kernel driver `npu40_open.ko` (1.0.0) for PCIe NPU card | GPL-2.0-only |
 | `driver-usb/` | [npu40-open-usb-driver](https://github.com/XylolabsInc/npu40-open-usb-driver) | Linux USB kernel driver `npu40_usb_open` (1.0.0) for USB NPU stick | GPL-2.0-only |
-| `runtime/` | [npu40-open-runtime](https://github.com/XylolabsInc/npu40-open-runtime) | `npu40-rt` CLI and `libnpu40_open_rt` C library | Proprietary 1.0 |
-| `compiler/` | [npu40-open-compiler](https://github.com/XylolabsInc/npu40-open-compiler) | `n40c` CLI compiler | Proprietary 1.0 |
+| `runtime/` | [xylo-npu-runtime](https://github.com/XylolabsInc/xylo-npu-runtime) | `npu40-rt` CLI and `libnpu40_open_rt` C library | Apache-2.0 |
+| `compiler/` | [xylo-npu-compiler](https://github.com/XylolabsInc/xylo-npu-compiler) | `n40c` CLI compiler | Apache-2.0 |
 
 ## Quickstart
 
@@ -31,7 +31,7 @@ curl -fsSL https://raw.githubusercontent.com/XylolabsInc/npu40-open-suite/main/s
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
-The installer verifies `SHA256SUMS.txt` and runs `npu40-rt selftest --mock` and a compiler smoke test (`n40c testgen`, `compile`, `validate`, and `check` on a generated linear ONNX model). See [npu40-open-runtime](https://github.com/XylolabsInc/npu40-open-runtime) and [npu40-open-compiler](https://github.com/XylolabsInc/npu40-open-compiler) for CLI and API usage.
+The installer verifies `SHA256SUMS.txt` and runs `npu40-rt selftest --mock` and a compiler smoke test (`n40c testgen`, `compile`, `validate`, and `check` on a generated linear ONNX model). See [xylo-npu-runtime](https://github.com/XylolabsInc/xylo-npu-runtime) and [xylo-npu-compiler](https://github.com/XylolabsInc/xylo-npu-compiler) for CLI and API usage.
 
 ## Build from source
 

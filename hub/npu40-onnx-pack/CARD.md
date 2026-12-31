@@ -20,7 +20,7 @@ tags:
   <h1>onnx-pack-NPU40</h1>
 </div>
 
-Compile a multi-input ONNX graph into an N40 pack for PCIe NPU card. [npu40-open-compiler](https://github.com/XylolabsInc/npu40-open-compiler) lowers supported dense layers to N40 and stores the other supported operators in a host graph plan.
+Compile a multi-input ONNX graph into an N40 pack for PCIe NPU card. [xylo-npu-compiler](https://github.com/XylolabsInc/xylo-npu-compiler) lowers supported dense layers to N40 and stores the other supported operators in a host graph plan.
 
 ## Usage
 

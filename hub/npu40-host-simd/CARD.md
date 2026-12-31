@@ -19,7 +19,7 @@ tags:
   <h1>host-simd-NPU40</h1>
 </div>
 
-Run the SIMD tensor operations used by [npu40-open-runtime](https://github.com/XylolabsInc/npu40-open-runtime/tree/v0.1.1) on the CPU. It covers normalization, attention, gated activations, and quantization.
+Run the SIMD tensor operations used by [xylo-npu-runtime](https://github.com/XylolabsInc/xylo-npu-runtime) on the CPU. It covers normalization, attention, gated activations, and quantization.
 
 ## Usage
 

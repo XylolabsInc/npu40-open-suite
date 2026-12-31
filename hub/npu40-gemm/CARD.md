@@ -20,7 +20,7 @@ tags:
   <h1>gemm-NPU40</h1>
 </div>
 
-Compile a linear projection to PCIe NPU card N40 with INT8 or packed INT4 weights. The package uses [npu40-open-compiler](https://github.com/XylolabsInc/npu40-open-compiler) for packing, validation, and simulation on the host.
+Compile a linear projection to PCIe NPU card N40 with INT8 or packed INT4 weights. The package uses [xylo-npu-compiler](https://github.com/XylolabsInc/xylo-npu-compiler) for packing, validation, and simulation on the host.
 
 ## Usage
 

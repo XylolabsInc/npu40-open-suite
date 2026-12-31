@@ -20,7 +20,7 @@ tags:
   <h1>fused-mlp-NPU40</h1>
 </div>
 
-Compile an MLP, SwiGLU, or convolution block to PCIe NPU card N40. This package builds the ONNX operators in Python and calls [npu40-open-compiler](https://github.com/XylolabsInc/npu40-open-compiler) for fusion and lowering.
+Compile an MLP, SwiGLU, or convolution block to PCIe NPU card N40. This package builds the ONNX operators in Python and calls [xylo-npu-compiler](https://github.com/XylolabsInc/xylo-npu-compiler) for fusion and lowering.
 
 ## Usage
 
