@@ -5,8 +5,7 @@ This repository bundles four Git submodules under separate licenses:
 
 - driver/   (XylolabsInc/npu40-open-driver)   GPL-2.0-only
 - driver-usb/ (XylolabsInc/npu40-open-usb-driver) GPL-2.0-only
-- runtime/  (XylolabsInc/npu40-open-runtime)  Xylolabs Proprietary License 1.0
-- compiler/ (XylolabsInc/npu40-open-compiler) Xylolabs Proprietary License 1.0
+xylo-npu-runtime and xylo-npu-compiler: Apache-2.0, https://github.com/XylolabsInc/xylo-npu-runtime and https://github.com/XylolabsInc/xylo-npu-compiler
 
 Suite wrapper scripts, Makefile, and documentation are licensed under the Xylolabs Proprietary License 1.0.
 See each submodule's LICENSE and NOTICE files for full terms.
