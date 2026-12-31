@@ -1,0 +1,16 @@
+[submodule "driver"]
+	path = driver
+	url = https://github.com/XylolabsInc/npu40-open-driver.git
+	branch = main
+[submodule "driver-usb"]
+	path = driver-usb
+	url = https://github.com/XylolabsInc/npu40-open-usb-driver.git
+	branch = main
+[submodule "runtime"]
+	path = runtime
+	url = https://github.com/XylolabsInc/npu40-open-runtime.git
+	branch = main
+[submodule "compiler"]
+	path = compiler
+	url = https://github.com/XylolabsInc/npu40-open-compiler.git
+	branch = main

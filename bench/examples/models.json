@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "name": "my-classifier",
+      "task": "classification",
+      "dataset": "imagenet",
+      "input_size": "224x224",
+      "input_shape": [1, 224, 224, 3],
+      "output_elements": 1000,
+      "tensor_set": "my-classifier-rgb-224",
+      "preprocessing": "describe how you prepared the tensors",
+      "ours": {
+        "path": "artifacts/my-classifier-ours.n40",
+        "source": "n40c local output",
+        "revision": "unknown",
+        "compiler_version": "unknown",
+        "compiler_git": "unknown"
+      }
+    }
+  ]
+}

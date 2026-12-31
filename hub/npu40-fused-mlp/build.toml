@@ -1,0 +1,13 @@
+[general]
+name = "npu40-fused-mlp"
+version = 1
+edition = 6
+license = "LicenseRef-Xylolabs-Proprietary-1.0"
+backends = ["cpu"]
+upstream = "https://github.com/XylolabsInc/npu40-open-suite"
+
+[general.hub]
+repo-id = "Xylolabs/fused-mlp-NPU40"
+
+[torch-noarch]
+pyext = ["py", "pyi", "txt"]
