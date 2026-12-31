@@ -106,8 +106,8 @@ if [[ $PREBUILT -eq 1 ]]; then
     for cmd in curl tar; do
         command -v "$cmd" >/dev/null 2>&1 || { echo "Missing $cmd." >&2; exit 1; }
     done
-    install_prebuilt_repo npu40-open-runtime npu40-open-runtime-linux-x86_64.tar.gz npu40-rt
-    install_prebuilt_repo npu40-open-compiler npu40-open-compiler-linux-x86_64.tar.gz n40c
+    install_prebuilt_repo xylo-npu-runtime npu40-open-runtime-linux-x86_64.tar.gz npu40-rt
+    install_prebuilt_repo xylo-npu-compiler npu40-open-compiler-linux-x86_64.tar.gz n40c
 
     if [[ $WITH_DRIVER -eq 1 ]]; then
         if [[ -n "$HERE" && -f "$HERE/driver/install.sh" ]]; then
@@ -132,7 +132,7 @@ else
         echo "No local checkout detected. Pass --prebuilt for a zero-toolchain Linux x86_64 install, or clone https://github.com/XylolabsInc/npu40-open-suite first." >&2
         exit 1
     fi
-    if [[ ! -f "$HERE/runtime/Cargo.toml" || ! -f "$HERE/compiler/Cargo.toml" ]]; then
+    if [[ ! -f "$HERE/runtime/runtime/Cargo.toml" || ! -f "$HERE/compiler/Cargo.toml" ]]; then
         echo "Initializing submodules..."
         git -C "$HERE" submodule update --init --recursive
     fi
@@ -141,15 +141,15 @@ else
     if [[ $WITH_FFI -eq 1 ]]; then RT_FLAGS+=(--with-ffi); fi
     if [[ $SKIP_TEST -eq 1 ]]; then RT_FLAGS+=(--skip-test); fi
 
-    bash "$HERE/runtime/scripts/install.sh" "${RT_FLAGS[@]}"
-    bash "$HERE/compiler/scripts/install.sh" --prefix "$PREFIX"
+    bash "$HERE/runtime/scripts/npu40/install.sh" "${RT_FLAGS[@]}"
+    bash "$HERE/compiler/scripts/npu40/install.sh" --prefix "$PREFIX"
 
     if [[ $WITH_DRIVER -eq 1 ]]; then
         sudo bash "$HERE/driver/install.sh"
     fi
 
     if [[ $SKIP_TEST -eq 0 ]]; then
-        N40C="$BIN_DIR/n40c" bash "$HERE/compiler/scripts/quickstart.sh" linear
+        N40C="$BIN_DIR/n40c" bash "$HERE/compiler/scripts/npu40/quickstart.sh" linear
     fi
 fi
 
@@ -161,4 +161,4 @@ case ":$PATH:" in
 esac
 echo "Next steps:"
 echo "  npu40-rt info --mock          # or drop --mock on a host with /dev/npu40_0"
-echo "  ./runtime/scripts/run-hf.sh --prompt \"Hello\" --max-tokens 64"
+echo "  ./runtime/scripts/npu40/run-hf.sh --prompt \"Hello\" --max-tokens 64"

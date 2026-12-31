@@ -8,9 +8,9 @@
 	branch = main
 [submodule "runtime"]
 	path = runtime
-	url = https://github.com/XylolabsInc/npu40-open-runtime.git
+	url = https://github.com/XylolabsInc/xylo-npu-runtime.git
 	branch = main
 [submodule "compiler"]
 	path = compiler
-	url = https://github.com/XylolabsInc/npu40-open-compiler.git
+	url = https://github.com/XylolabsInc/xylo-npu-compiler.git
 	branch = main
