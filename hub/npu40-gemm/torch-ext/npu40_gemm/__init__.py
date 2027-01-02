@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """npu40-gemm: PCIe NPU card INT8/INT4 GEMM compiled to 64-bit ISA .n40 v7/v8
 via n40c, statically checked with n40c validate, and executed on the host by n40c sim.

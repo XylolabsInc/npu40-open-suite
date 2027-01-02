@@ -1,8 +1,7 @@
 npu40-fused-mlp (npu40-open-suite)
 Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 
-These files are licensed under the Xylolabs Proprietary License, Version 1.0. See
-the file LICENSE.txt. For uses it doesn't allow, ask Xylolabs Inc. for a written
-license.
+These files are licensed under the Apache License, Version 2.0. See the file
+LICENSE.txt.
 
 Independent community project; not affiliated with, endorsed by, or sponsored by

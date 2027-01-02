@@ -6,7 +6,7 @@
 #     "torch",
 # ]
 # ///
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """npu40-gemm: compile an INT8 GEMM to .n40, run n40c validate + n40c sim, and compare with float64.
 

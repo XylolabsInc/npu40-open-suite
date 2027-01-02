@@ -6,7 +6,7 @@
 #     "torch",
 # ]
 # ///
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """npu40-onnx-pack: compile a 2-input ONNX graph to .n40pack, verify digests, and run on --cpu-sim.
 

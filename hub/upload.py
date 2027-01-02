@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """Build and upload Hugging Face Kernel Hub packages from `hub/` without Python bytecode artifacts.
 
@@ -237,7 +237,7 @@ def build_project(name: str, out_root: Path, version: str, org: str = "Xylolabs"
         "version": 1,
         "build-layout": "files",
         "kernels-minver": "0.14.0",
-        "license": "LicenseRef-Xylolabs-Proprietary-1.0",
+        "license": "Apache-2.0",
         "upstream": "https://github.com/XylolabsInc/npu40-open-suite",
         "python-depends": [],
         "kernel-depends": [],

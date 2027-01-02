@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """npu40-onnx-pack: PCIe NPU card multi-input ONNX-to-.n40pack (onnx_pack_v1)
 compiler, bundle inspector, and runner wrapping `n40c compile-onnx-pack` and `npu40-rt pack-onnx`.

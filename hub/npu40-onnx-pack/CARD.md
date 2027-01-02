@@ -1,8 +1,6 @@
 ---
 library_name: kernels
-license: other
-license_name: xylolabs-proprietary-1.0
-license_link: https://github.com/XylolabsInc/npu40-open-suite/blob/main/LICENSE
+license: apache-2.0
 tags:
 - kernels
 - vendor
@@ -41,5 +39,5 @@ Install `torch` and `numpy` alongside `kernels`. Put `n40c` and `npu40-rt` on `P
 
 ## License
 
-Xylolabs Proprietary License 1.0. See `LICENSE.txt` and `NOTICE.txt` in the build.
+Apache-2.0. See `LICENSE.txt` and `NOTICE.txt` in the build.
 

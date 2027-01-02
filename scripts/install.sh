@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 # One-command bootstrap for npu40-open-suite: install npu40-rt & n40c (from prebuilt Linux x86_64
 # GitHub Releases or from source), optionally install the Linux PCIe DKMS driver, and run smokes.

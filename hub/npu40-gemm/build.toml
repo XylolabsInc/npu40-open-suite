@@ -2,7 +2,7 @@
 name = "npu40-gemm"
 version = 1
 edition = 6
-license = "LicenseRef-Xylolabs-Proprietary-1.0"
+license = "Apache-2.0"
 backends = ["cpu"]
 upstream = "https://github.com/XylolabsInc/npu40-open-suite"
 

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """Copy the standalone SIMD kernels from the runtime submodule."""
 
@@ -10,7 +10,7 @@ PROJECT = Path(__file__).resolve().parent
 RUNTIME = PROJECT.parents[1] / "runtime"
 RT = Path("crates/npu40-rt/src")
 TARGET = PROJECT / "torch-ext/npu40_host_simd/native"
-HEADER = """// SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+HEADER = """// SPDX-License-Identifier: Apache-2.0
 // Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 // Copied by sync.py.
 

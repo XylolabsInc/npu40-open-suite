@@ -1,8 +1,6 @@
 ---
 library_name: kernels
-license: other
-license_name: xylolabs-proprietary-1.0
-license_link: https://github.com/XylolabsInc/npu40-open-suite/blob/main/LICENSE
+license: apache-2.0
 tags:
 - kernels
 - vendor
@@ -40,5 +38,5 @@ Install `torch` alongside `kernels` and put Rust 1.100 or later on `PATH`. The f
 
 ## License
 
-Xylolabs Proprietary License 1.0. See `LICENSE.txt` and `NOTICE.txt` in the build.
+Apache-2.0. See `LICENSE.txt` and `NOTICE.txt` in the build.
 

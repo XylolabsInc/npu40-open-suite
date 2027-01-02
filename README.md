@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+<!-- SPDX-License-Identifier: Apache-2.0
      Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc. -->
 
 <p align="center">
@@ -38,4 +38,4 @@ Compiler, runtime, and driver documentation is in the [unified NPU documentation
 
 ## License
 
-The suite `Makefile`, `scripts/`, and documentation are licensed under the [Xylolabs Proprietary License 1.0](LICENSE) ([NOTICE](NOTICE)), allowing evaluation and non-commercial use in unmodified form. Submodules keep their own licenses (`GPL-2.0-only` for both drivers; `Apache-2.0` for runtime and compiler). Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
+The suite `Makefile`, `scripts/`, and documentation are licensed under the [Apache License 2.0](LICENSE) ([NOTICE](NOTICE)). Submodules keep their own licenses (`GPL-2.0-only OR Apache-2.0` for both drivers; `Apache-2.0` for runtime and compiler). Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: LicenseRef-Xylolabs-Proprietary-1.0
+# SPDX-License-Identifier: Apache-2.0
 # Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
 """npu40-hadamard-quant: standalone pure-PyTorch block Hadamard rotation (M=64/128) and
 symmetric A8/A16/W4/O8/O16 quantization matching PCIe NPU card npu40-ext.
